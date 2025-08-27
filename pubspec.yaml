@@ -1,0 +1,179 @@
+name: ai_spa
+description: Flutter project for AISpa
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.5 <4.0.0'
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  provider: ^6.1.1
+  syncfusion_flutter_pdfviewer: ^22.2.8
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^2.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+     - assets/aispa.png
+     - assets/active1.png
+     - assets/inactive1.png
+     - assets/active2.png
+     - assets/inactive2.png
+     - assets/active3.png
+     - assets/inactive3.png
+     - assets/active4.png
+     - assets/inactive4.png
+     - assets/active5.png
+     - assets/inactive5.png
+     - assets/chromoBackground.jpg
+     - assets/chromo1.png
+     - assets/chromo2.png
+     - assets/chromo3.png
+     - assets/chromo4.png
+     - assets/chromo5.png
+     - assets/chromo6.png
+     - assets/chromo7.png
+     - assets/chromo8.png
+     - assets/chromo9.png
+     - assets/chromo10.png
+     - assets/chromo11.png
+     - assets/chromo12.png
+     - assets/chromo13.png
+     - assets/chromo14.png
+     - assets/chromo15.png
+     - assets/chromo16.png
+     - assets/h01.png
+     - assets/h02.png
+     - assets/h03.png
+     - assets/h04.png
+     - assets/h05.png
+     - assets/h06.png
+     - assets/h07.png
+     - assets/h08.png
+     - assets/h09.png
+     - assets/h10.png
+     - assets/h11.png
+     - assets/h12.png
+     - assets/h13.png
+     - assets/h14.png
+     - assets/h15.png
+     - assets/heavenBackground.jpg
+     - assets/hlt01.png
+     - assets/hlt02.png
+     - assets/hlt03.png
+     - assets/hlt04.png
+     - assets/hlt05.png
+     - assets/hlt06.png
+     - assets/hlt07.png
+     - assets/hlt08.png
+     - assets/hlt09.png
+     - assets/hlt10.png
+     - assets/hlt11.png
+     - assets/hlt12.png
+     - assets/hlt13.png
+     - assets/hlt14.png
+     - assets/hlt15.png
+     - assets/holisticBackground.jpg
+     - assets/ispaIcon.png
+     - assets/drop1.png
+     - assets/drop2.png
+     - assets/drop3.png
+     - assets/waterEmtry.jpg
+     - assets/waterFull.jpg
+     - assets/waterfall1.png
+     - assets/waterfall2.png
+     - assets/aroma1.png
+     - assets/aroma2.png
+     - assets/bubble1.png
+     - assets/bubble2.png
+     - assets/jet1.png
+     - assets/jet2.png
+     - assets/pause.png
+     - assets/play.png
+     - assets/bubbleSlider.png
+     - assets/sun.png
+     - assets/wifi.png
+     - assets/circle_play.png
+     - assets/stanby.png
+     - assets/favorite.png
+     - assets/userguide.pdf
+
+
+
+
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/assets-and-images/#resolution-aware
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/assets-and-images/#from-packages
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/custom-fonts/#from-packages
